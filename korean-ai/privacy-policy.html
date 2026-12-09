@@ -82,8 +82,17 @@
   (Apple on iOS, Google on Android), which may process the audio on its own servers under
   its own privacy policy. We never receive, record, or store your voice. In a conversation, only the
   recognised text is sent to our server, as a normal message; in speak-along practice the text is
-  compared on your device and is not sent. Replies are read aloud by your device's
-  built-in text-to-speech. You can use the App without the microphone by typing.</p>
+  compared on your device and is not sent. You can use the App without the microphone by typing.</p>
+
+  <p>Korean text (lesson cards, practice sentences and the tutor's replies) is read aloud by your
+  device's built-in text-to-speech. In version 2.0 and later it may instead be read by a more
+  natural voice: the Korean text to be read is then sent through our server to
+  Google Cloud Text-to-Speech, which returns the audio. Only the text to be read is sent; your
+  voice, your messages and your identifiers are not. Audio of lesson cards and practice sentences,
+  which is the same for every learner, is kept on our server so that it is created only once.
+  Audio of the tutor's replies is not kept on our server; it is saved on your device until the
+  App is next opened. A hashed IP address is counted per day to keep this service within its
+  limits, as described in Section 1d.</p>
 
   <p><strong>d) IP Address and Daily Counters</strong><br>
   Our server sees your IP address when the App connects. To enforce daily limits and stop
@@ -139,7 +148,8 @@
     <li><strong>Vercel</strong> — API hosting (<a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>)</li>
     <li><strong>RevenueCat</strong> — Subscription management (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>)</li>
     <li><strong>Google (Firebase Analytics)</strong> — Usage analytics, version 2.0 and later (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>)</li>
-    <li><strong>Supabase</strong> — Database hosting for daily counters (<a href="https://supabase.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>)</li>
+    <li><strong>Google Cloud Text-to-Speech</strong> — Read-aloud voice, version 2.0 and later; receives only the Korean text to be read (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>)</li>
+    <li><strong>Supabase</strong> — Database hosting for daily counters, and storage of lesson audio (<a href="https://supabase.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>)</li>
     <li><strong>Google AdMob</strong> — Advertising, free tier, versions earlier than 2.0 only (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>)</li>
   </ul>
   <p>Voice input is processed by the speech recognition service built into your device (Apple or Google), as described in Section 1c.</p>
@@ -170,6 +180,7 @@
     <li><strong>Identifiers, hashed IP addresses &amp; daily counters</strong> — Retained for up to 90 days, then automatically deleted.</li>
     <li><strong>Usage analytics</strong> — Kept by Google Analytics for a limited period (2 months by default for data tied to an installation), then deleted or aggregated.</li>
     <li><strong>Voice</strong> — Never received or stored by us.</li>
+    <li><strong>Read-aloud audio</strong> — Audio of lesson cards and practice sentences contains no user data and is kept on our server. Audio of the tutor's replies is not kept on our server.</li>
     <li><strong>Local app data</strong> — Retained on your device until you uninstall the App or clear app data.</li>
   </ul>
 

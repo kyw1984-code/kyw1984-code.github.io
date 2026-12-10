@@ -72,7 +72,11 @@
   <p><strong>b) Conversation Content</strong><br>
   Text messages you send during practice sessions are transmitted to our API server
   (hosted on Vercel) and forwarded to Anthropic's Claude AI to generate responses.
-  We do not store conversation content on our servers after the response is returned.
+  We do not store the messages you send. In version 2.0 and later, the tutor's answer to each
+  message (which may quote words from your message, for example in a correction) is kept on our
+  server for up to 24 hours, linked only to your device or subscriber identifier, so that an
+  answer lost because of a dropped connection can be delivered when the App sends the message
+  again, without counting it twice. It is then automatically deleted.
   Anthropic may retain data per their own
   <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
 
@@ -91,7 +95,8 @@
   voice, your messages and your identifiers are not. Audio of lesson cards and practice sentences,
   which is the same for every learner, is kept on our server so that it is created only once.
   Audio of the tutor's replies is not kept on our server; it is saved on your device until the
-  App is next opened. A hashed IP address is counted per day to keep this service within its
+  App is next opened. The text of the tutor's replies is sent in a way that keeps it out of web
+  addresses and server access logs. A hashed IP address is counted per day to keep this service within its
   limits, as described in Section 1d.</p>
 
   <p><strong>d) IP Address and Daily Counters</strong><br>
@@ -176,7 +181,7 @@
   <!-- 5 -->
   <h2>5. Data Retention</h2>
   <ul>
-    <li><strong>Conversation messages</strong> — Not retained on our servers after response delivery.</li>
+    <li><strong>Conversation messages</strong> — The messages you send are not retained on our servers. The tutor's answers are kept for up to 24 hours to recover answers lost in transit (version 2.0 and later), then automatically deleted.</li>
     <li><strong>Identifiers, hashed IP addresses &amp; daily counters</strong> — Retained for up to 90 days, then automatically deleted.</li>
     <li><strong>Usage analytics</strong> — Kept by Google Analytics for a limited period (2 months by default for data tied to an installation), then deleted or aggregated.</li>
     <li><strong>Voice</strong> — Never received or stored by us.</li>
